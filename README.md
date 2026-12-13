@@ -1,3 +1,5 @@
+![Churn Analysis Cover](Img/Churn_Analysis_Cover.png)
+
 # Telecom Customer Churn Analysis
 
 **End-to-end data analytics project: SQL Server (ETL and data cleaning) and Power BI (interactive dashboard) to identify why telecom customers leave and where retention efforts should focus.**
@@ -161,7 +163,7 @@ Separating joiners from the churn base keeps churn metrics clean and lets the da
 
 ## Dashboard
 
-![Churn Analysis Dashboard](Img/Churn Analysis_page-0001.jpg)
+![Churn Analysis Dashboard](Img/Churn_Analysis_page-0001.png)
 
 **Dashboard components**
 
@@ -220,3 +222,5 @@ Aspiring Data Analyst / BI Analyst, Nagpur, India
 ---
 
 *If you found this project useful, consider giving it a star.*
+
+![Churn Analysis Poster ](Img/Churn_Analysis_Poster.png)
